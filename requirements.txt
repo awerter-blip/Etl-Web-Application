@@ -17,4 +17,4 @@ sentence-transformers
 pypdf
 python-docx
 supabase
-fitz
+pymupdf
