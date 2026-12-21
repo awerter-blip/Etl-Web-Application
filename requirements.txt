@@ -18,3 +18,4 @@ pypdf
 python-docx
 supabase
 pymupdf
+easyocr
