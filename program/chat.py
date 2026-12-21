@@ -21,7 +21,7 @@ from docx import Document
 # 1. Beállítások
 # =========================================================
 
-#openai_key = st.secrets["OPENAI_API_KEY"]
+openai_key = st.secrets["OPENAI_API_KEY"]
 
 COLLECTION_NAME = "uploaded_documents_local_v1"
 
