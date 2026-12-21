@@ -1,0 +1,19 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# AI models
+model_cache/
+*.gguf
+*.safetensors
+
+# ChromaDB
+chroma_db/
+chroma_data/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
